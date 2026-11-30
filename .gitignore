@@ -1,0 +1,4 @@
+# competition data is not redistributable
+*.csv
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+PyWavelets
+scikit-image
+torch
+matplotlib
