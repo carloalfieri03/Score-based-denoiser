@@ -68,11 +68,11 @@ Result: 6th place on the Kaggle leaderboard, RMSE = 0.07342
 ```
 .
 ├── README.md
-├── denoiser.ipynb      # full pipeline: preprocessing → wavelets → CNN → Langevin → submission
+├── denoiser.ipynb      
 ├── requirements.txt
 ├── checkpoints/
-│   └── dncnn_best.pt   # trained CNN weights + training history
-└── data/               # competition CSVs (not included, see "How to run")
+│   └── dncnn_best.pt   
+└── data/            
 ```
 
 ## How to run
